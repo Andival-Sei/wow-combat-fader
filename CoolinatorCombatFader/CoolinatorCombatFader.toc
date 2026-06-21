@@ -1,0 +1,11 @@
+## Interface: 120007
+## Title: Combat Fader
+## Notes: Modular frame fader for combat, hover, target, and instance state.
+## Author: local
+## Version: 2.0.0
+## OptionalDeps: Coolinator
+## SavedVariables: CoolinatorCombatFaderDB
+## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+
+CoolinatorCombatFader.lua
+Modules/Coolinator.lua

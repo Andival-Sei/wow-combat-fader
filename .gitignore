@@ -1,0 +1,9 @@
+.vscode/
+.idea/
+.mcp.json
+*.zip
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
