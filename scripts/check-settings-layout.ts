@@ -40,6 +40,8 @@ requireText("function addon.SetOptionsScale", "нет масштаба окна 
 requireText("optionsFrame:SetResizable(true)", "окно настроек нельзя изменить по размеру");
 requireText("optionsWidth", "размер окна не сохраняется");
 requireText("for event in pairs(module.events or {})", "события модулей не регистрируются динамически");
+requireText('activeModule = "chatbubbles"', "после удаления Coolinator выбрана неверная стартовая страница");
+requireText('if db.activeModule == "coolinator" then', "нет миграции с удалённой страницы Coolinator");
 rejectText("local previousModule", "в окне осталась кнопка предыдущего модуля");
 rejectText("local nextModule", "в окне осталась кнопка следующего модуля");
 

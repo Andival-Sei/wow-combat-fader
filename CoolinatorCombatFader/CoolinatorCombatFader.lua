@@ -7,7 +7,7 @@ addon.modules = {}
 addon.orderedModules = {}
 
 local GENERAL_DEFAULTS = {
-  activeModule = "coolinator",
+  activeModule = "chatbubbles",
   showMinimapButton = true,
   optionsScale = 1,
   optionsWidth = 700,
@@ -760,6 +760,12 @@ local function InitializeDB()
   db = CoolinatorCombatFaderDB
   CopyDefaults(db, GENERAL_DEFAULTS)
   db.modules = db.modules or {}
+
+  -- Coolinator 12.1 умеет управлять видимостью самостоятельно. Переводим
+  -- сохранённую активную страницу с удалённого модуля на пузыри чата.
+  if db.activeModule == "coolinator" then
+    db.activeModule = "chatbubbles"
+  end
 
   for _, module in ipairs(addon.orderedModules) do
     db.modules[module.id] = db.modules[module.id] or {}

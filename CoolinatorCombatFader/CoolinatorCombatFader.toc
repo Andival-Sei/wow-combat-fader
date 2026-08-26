@@ -1,9 +1,9 @@
-## Interface: 120007
+## Interface: 120100, 120007
 ## Title: Combat Fader
-## Notes: Modular UI fader and mouse/camera fixes.
+## Notes: Modular chat bubble and mouse/camera utilities.
 ## Author: local
-## Version: 3.1.2
-## OptionalDeps: Coolinator, RondoMedia
+## Version: 3.2.0
+## OptionalDeps: RondoMedia
 ## SavedVariables: CoolinatorCombatFaderDB
 ## IconTexture: Interface\Icons\INV_Misc_Note_01
 ## AddonCompartmentFunc: CombatFader_OnAddonCompartmentClick
@@ -11,7 +11,6 @@
 ## AddonCompartmentFuncOnLeave: CombatFader_OnAddonCompartmentLeave
 
 CoolinatorCombatFader.lua
-Modules/Coolinator.lua
 Modules/MouseFix.lua
 Modules/ChatBubbles/Reveal.lua
 Modules/ChatBubbles/Sender.lua
