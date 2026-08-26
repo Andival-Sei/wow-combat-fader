@@ -2,8 +2,10 @@ local _, addon = ...
 
 local module = {
   id = "coolinator",
+  requiredAddon = "Coolinator",
   title = "Coolinator",
   description = "Плавно настраивает прозрачность Coolinator по бою, наведению, цели и типу зоны.",
+  optionsHeight = 320,
   defaults = {
     enabled = true,
     inCombatAlpha = 1,
@@ -199,7 +201,7 @@ function module:OnEvent(_, event)
 
   if _G.CoolinatorPrimaryGroupAnchor then
     pcall(hooksecurefunc, _G.CoolinatorPrimaryGroupAnchor, "SetAllPoints", function()
-      addon.ApplyActiveModule(true)
+      addon.ApplyModules(true)
     end)
   end
 

@@ -1,11 +1,22 @@
 ## Interface: 120007
 ## Title: Combat Fader
-## Notes: Modular frame fader for combat, hover, target, and instance state.
+## Notes: Modular UI fader and mouse/camera fixes.
 ## Author: local
-## Version: 2.0.0
-## OptionalDeps: Coolinator
+## Version: 3.1.2
+## OptionalDeps: Coolinator, RondoMedia
 ## SavedVariables: CoolinatorCombatFaderDB
-## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## AddonCompartmentFunc: CombatFader_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: CombatFader_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: CombatFader_OnAddonCompartmentLeave
 
 CoolinatorCombatFader.lua
 Modules/Coolinator.lua
+Modules/MouseFix.lua
+Modules/ChatBubbles/Reveal.lua
+Modules/ChatBubbles/Sender.lua
+Modules/ChatBubbles/Migration.lua
+Modules/ChatBubbles/Style.lua
+Modules/ChatBubbles/Runtime.lua
+Modules/ChatBubbles/Options.lua
+Modules/ChatBubbles.lua
