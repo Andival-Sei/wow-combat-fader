@@ -868,6 +868,7 @@ end
 SLASH_COMBATFADER1 = "/cfader"
 SLASH_COMBATFADER2 = "/ccf"
 SLASH_COMBATFADER3 = "/coolifader"
+SLASH_COMBATFADER4 = "/combatfader"
 SlashCmdList.COMBATFADER = function(input)
   input = (input or ""):lower()
   local module = GetActiveModule()

@@ -17,7 +17,7 @@ for (const file of orderedFiles) {
   if (index <= previous) throw new Error(`неверный порядок TOC: ${file}`);
   previous = index;
 }
-if (!toc.includes("## Version: 3.2.0")) throw new Error("версия Combat Fader не обновлена до 3.2.0");
+if (!toc.includes("## Version: 3.2.1")) throw new Error("версия Combat Fader не обновлена до 3.2.1");
 if (!toc.includes("## AddonCompartmentFunc: CombatFader_OnAddonCompartmentClick")) throw new Error("нет штатной кнопки в общей панели аддонов");
 if (!toc.includes("## AddonCompartmentFuncOnEnter: CombatFader_OnAddonCompartmentEnter")) throw new Error("нет tooltip штатной кнопки");
 
